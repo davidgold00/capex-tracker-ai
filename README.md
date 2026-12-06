@@ -6,7 +6,7 @@ Tracks five technology companies' capital spending against operating cash flow a
 >
 > **60 seconds:** Open the [interactive explainer](https://davidgold00.github.io/capex-tracker-ai/) once Pages is enabled, or read the two findings below and the [current status](GUIDANCE_PROGRESS.md).
 >
-> **10 minutes:** Follow the [interview walkthrough](docs/WALKTHROUGH.md) and replay one claim with `make demo`.
+> **10 minutes:** Follow the [project walkthrough](docs/WALKTHROUGH.md) and replay one claim with `make demo`.
 >
 > **Deep dive:** Follow the [system and four workflows](docs/WORKFLOWS.md), then inspect the [frozen test](eval/test_results.json), [dev bake-off](eval/MODEL_BAKEOFF.md) and [approval policy](docs/decisions/ADR-005-corroboration-approval.md).
 
