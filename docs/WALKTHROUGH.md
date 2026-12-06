@@ -1,4 +1,4 @@
-# Interview walkthrough
+# Project walkthrough
 
 ## Two minutes
 
@@ -34,7 +34,7 @@
 
 **Show this.** [System and workflow diagrams](WORKFLOWS.md) · [Failure log](FAILURES.md) · [Bake-off](../eval/MODEL_BAKEOFF.md) · `make demo-guard` · [AI development](AI_DEVELOPMENT.md)
 
-## Twelve interview questions
+## Twelve questions about the workflow
 
 | Question | Answer grounded in the repository |
 |---|---|
