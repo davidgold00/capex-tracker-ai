@@ -1,12 +1,12 @@
-# capex-tracker-ai
+# Capex Tracker AI
 
 Tracks five technology companies' capital spending against operating cash flow and compares filed forecasts with fiscal-year actuals.
 
 > **Start here**
 >
-> **60 seconds:** Open the [interactive explainer](https://davidgold00.github.io/capex-tracker-ai/) once Pages is enabled, or read the two findings below and the [current status](GUIDANCE_PROGRESS.md).
+> **60 seconds:** Read the spending and guidance findings below, then check [which claims qualified and which are still pending](GUIDANCE_PROGRESS.md).
 >
-> **10 minutes:** Follow the [project walkthrough](docs/WALKTHROUGH.md) and replay one claim with `make demo`.
+> **10 minutes:** Install the [local dependencies](#how-to-run-it-locally), then run `make demo` or read the [saved claim trace](docs/TRACE_EXAMPLE.md). The replay uses checked-in evidence; it does not require a live model or SEC contact.
 >
 > **Deep dive:** Follow the [system and four workflows](docs/WORKFLOWS.md), then inspect the [frozen test](eval/test_results.json), [dev bake-off](eval/MODEL_BAKEOFF.md) and [approval policy](docs/decisions/ADR-005-corroboration-approval.md).
 
@@ -93,15 +93,9 @@ Aggregate capex rose from $181.5B in Q2 2026 to $230.4B in Q3 2026. Aggregate ca
 *template-generated, fact-checked*
 <!-- WHAT_CHANGED:END -->
 
-## My read this quarter
+## What the AI added in this test
 
-<!-- NOTES:START -->
-Notes coming soon.
-<!-- NOTES:END -->
-
-## About me
-
-[DAVID: Add why you built this and what roles you are looking for.]
+On the [frozen filing test](eval/test_results.json), the rules found all **13 of 13** labeled forecasts, with no false positives. The local Qwen 1.5B model found **5 of 13**, with **5 of 7** proposals correct. Detection is not approval: a proposed forecast still needs evidence for the fiscal year, amount and spending definition before it can enter a comparison to actuals. The model did not improve extraction on this test, and reviewer time was not measured. The checked-in demo replays a real extraction error without a live model.
 
 ## Why this matters
 
@@ -146,16 +140,23 @@ Two filing quirks needed handling. Amazon reports trailing-twelve-month figures 
 
 ## How to run it locally
 
+Use Python 3.12 for the tested setup.
+
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
-export SEC_USER_AGENT="Your Name <your email address>"
-
 pytest
+make demo
+```
+
+The demo uses checked-in files. To refresh the live filings, set an identifying contact for the SEC in your local shell, then run the updater:
+
+```bash
+export SEC_USER_AGENT="Your Name <your email address>"
 python -m capex_tracker update
 ```
 
-SEC requires a User-Agent that identifies you. Other commands:
+Other commands:
 
 | Command | What it does |
 |---|---|
