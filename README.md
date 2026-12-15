@@ -93,6 +93,10 @@ Aggregate capex rose from $181.5B in Q2 2026 to $230.4B in Q3 2026. Aggregate ca
 *template-generated, fact-checked*
 <!-- WHAT_CHANGED:END -->
 
+<!-- NOTES:START -->
+Notes coming soon.
+<!-- NOTES:END -->
+
 ## What the AI added in this test
 
 On the [frozen filing test](eval/test_results.json), the rules found all **13 of 13** labeled forecasts, with no false positives. The local Qwen 1.5B model found **5 of 13**, with **5 of 7** proposals correct. Detection is not approval: a proposed forecast still needs evidence for the fiscal year, amount and spending definition before it can enter a comparison to actuals. The model did not improve extraction on this test, and reviewer time was not measured. The checked-in demo replays a real extraction error without a live model.
