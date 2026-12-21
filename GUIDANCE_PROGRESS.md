@@ -4,9 +4,9 @@ Meta raised the midpoint in 9 of 9 revisions and actual spending was a median +1
 
 | Approved by corroboration | Dual extractor | Manual | Model-assisted pending | Other pending |
 |---:|---:|---:|---:|---:|
-| 13 | 0 | 0 | 16 | 114 |
+| 13 | 0 | 0 | 16 | 115 |
 
-**Coverage.** 159 SEC documents. 143 distinct review items, including 38 positive proposals with an annual target. Items / annual proposals: AMZN 20/12, GOOGL 13/5, META 40/19, MSFT 48/0, ORCL 22/2.
+**Coverage.** 161 SEC documents. 144 distinct review items, including 39 positive proposals with an annual target. Items / annual proposals: AMZN 20/12, GOOGL 13/5, META 40/19, MSFT 48/0, ORCL 23/3.
 
 **Frozen test.** Rules precision 13/13 and recall 13/13. Qwen 1.5B precision 5/7 and recall 5/13. Fully verified rules predictions: 7/13 originally, 8/13 in the [post-fix diagnostic](eval/VERIFICATION_DIAGNOSIS.md).
 

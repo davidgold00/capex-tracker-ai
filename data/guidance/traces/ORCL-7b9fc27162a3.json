@@ -1,0 +1,53 @@
+{
+  "id": "ORCL-7b9fc27162a3",
+  "passage": "We expect our capital expenditures in fiscal 2027 to be higher than fiscal 2026 as we increase our existing data center capacity and establish data centers in new geographic locations in order to meet current and expected customer demand for our cloud offerings.",
+  "rules": [
+    {
+      "cassette": null,
+      "checks": {
+        "annual_period": true,
+        "capex_outlook": true,
+        "comparison_series": true,
+        "direction": true,
+        "dollars_and_units": true,
+        "verbatim_quote": true
+      },
+      "statement": {
+        "company": "ORCL",
+        "comparison_series": "capex",
+        "definition_note": "Capital Expenditures: Cash used for capital expenditures",
+        "evidence_quote": "We expect our capital expenditures in fiscal 2027 to be higher than fiscal 2026 as we increase our existing data center capacity and establish data centers in new geographic locations in order to meet current and expected customer demand for our cloud offerings.",
+        "form": "10-Q",
+        "mapping_reason": "The MD&A explicitly identifies cash used for capex.",
+        "proposal": {
+          "confidence": 1.0,
+          "direction": "up",
+          "fiscal_year": 2027,
+          "guidance_kind": "directional",
+          "high_usd": null,
+          "low_usd": null,
+          "rationale": "Explicit movement."
+        },
+        "source_accession": "0001193125-26-497485",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+        "statement_date": "2026-12-15",
+        "target_period": {
+          "end": "2027-05-31",
+          "fiscal_year": 2027,
+          "start": "2026-06-01"
+        }
+      }
+    }
+  ],
+  "source": {
+    "accession": "0001193125-26-497485",
+    "company": "ORCL",
+    "filed": "2026-12-15",
+    "form": "10-Q",
+    "raw_sha256": "afb4ea370288e3b8cd9f627c35eab22083ff0c7952025cf5b3a21eaed1b51276",
+    "results_period": "2026-11-30",
+    "sha256": "44866cb06dc952513ab3dcab5e9a89ed07cc8576e7f6c6ada42df94c65911f17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "windows": 3
+  }
+}

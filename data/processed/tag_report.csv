@@ -25,13 +25,13 @@ Microsoft,MSFT,ocf,NetCashProvidedByUsedInOperatingActivitiesContinuingOperation
 Microsoft,MSFT,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,primary,64,64,2016-06-30,2026-09-30,0,0
 Microsoft,MSFT,revenue,Revenues,stitched,22,12,2007-09-30,2010-12-31,10,0
 Microsoft,MSFT,revenue,SalesRevenueNet,stitched,61,51,2009-06-30,2018-03-31,10,3
-Nvidia,NVDA,revenue,Revenues,primary,121,121,2008-01-27,2026-07-26,0,0
+Nvidia,NVDA,revenue,Revenues,primary,123,123,2008-01-27,2026-10-25,0,0
 Nvidia,NVDA,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,stitched,18,3,2017-01-29,2022-01-30,15,0
-Oracle,ORCL,capex,PaymentsToAcquirePropertyPlantAndEquipment,primary,66,66,2010-05-31,2026-08-31,0,0
+Oracle,ORCL,capex,PaymentsToAcquirePropertyPlantAndEquipment,primary,67,67,2010-05-31,2026-11-30,0,0
 Oracle,ORCL,capex,PaymentsForProceedsFromProductiveAssets,stitched,13,8,2008-05-31,2011-05-31,5,0
 Oracle,ORCL,finance_lease_principal,FinanceLeasePrincipalPayments,primary,7,7,2024-08-31,2026-02-28,0,0
-Oracle,ORCL,ocf,NetCashProvidedByUsedInOperatingActivities,primary,60,60,2008-05-31,2026-08-31,0,0
+Oracle,ORCL,ocf,NetCashProvidedByUsedInOperatingActivities,primary,61,61,2008-05-31,2026-11-30,0,0
 Oracle,ORCL,ocf,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,stitched,24,14,2012-05-31,2018-02-28,10,0
-Oracle,ORCL,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,primary,56,56,2017-05-31,2026-08-31,0,0
+Oracle,ORCL,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,primary,58,58,2017-05-31,2026-11-30,0,0
 Oracle,ORCL,revenue,Revenues,stitched,73,59,2008-05-31,2026-05-31,14,4
 Oracle,ORCL,revenue,SalesRevenueNet,unused,16,0,2008-05-31,2011-05-31,16,16

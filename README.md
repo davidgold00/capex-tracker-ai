@@ -11,7 +11,7 @@ Tracks five technology companies' capital spending against operating cash flow a
 > **Deep dive:** Follow the [system and four workflows](docs/WORKFLOWS.md), then inspect the [frozen test](eval/test_results.json), [dev bake-off](eval/MODEL_BAKEOFF.md) and [approval policy](docs/decisions/ADR-005-corroboration-approval.md).
 
 <!-- HEADLINE:START -->
-**In the four quarters to Q3 2026, Microsoft, Alphabet, Amazon, Meta and Oracle spent $691.0B on capex, equal to 95% of their operating cash flow, up from 64% a year earlier.**
+**In the four quarters to Q3 2026, Microsoft, Alphabet, Amazon, Meta and Oracle spent $691.0B on capex, equal to 95% of their operating cash flow, up from 64% a year earlier.** Q4 2026 is partial (1 of 5 companies have reported) and is excluded.
 <!-- HEADLINE:END -->
 
 The default headline covers five issuers over four quarters (n=20 company-quarters per trailing window). Reported capex includes spending outside AI.
@@ -32,7 +32,7 @@ Human audit pending (n=30 sampled).
 
 Initial means the earliest approved range in this filing sample. Earlier single-source forecasts can remain pending.
 
-Documents with an identified company-wide spending forecast among SEC filings read: Microsoft 10/32 (0 numeric, 10 direction only), Alphabet 5/33 (4 numeric, 1 direction only), Amazon 11/32 (3 numeric, 8 direction only), Meta 32/32 (32 numeric, 0 direction only), Oracle 2/30 (1 numeric, 1 direction only). One document counts once. Additional guidance given on calls is outside this filing-only search.
+Documents with an identified company-wide spending forecast among SEC filings read: Microsoft 10/32 (0 numeric, 10 direction only), Alphabet 5/33 (4 numeric, 1 direction only), Amazon 11/32 (3 numeric, 8 direction only), Meta 32/32 (32 numeric, 0 direction only), Oracle 3/32 (1 numeric, 2 direction only). One document counts once. Additional guidance given on calls is outside this filing-only search.
 
 ![Approved forecasts and fiscal-year actuals](docs/charts/guidance_path.png)
 
@@ -42,7 +42,7 @@ Documents with an identified company-wide spending forecast among SEC filings re
 The audit sample contains all 13 auto-corroborated claims and 17 seeded pending items. Open [audit_sample.csv](data/guidance/audit_sample.csv) on GitHub, select the pencil, fill only `david_verdict` and `david_note`, and commit. Mark `correct` if the linked evidence supports the policy decision to approve or withhold, `incorrect` if you disagree, or `unsure`. Agreement is reported separately by decision, excluding blank and unsure verdicts from the denominator. [Audit reporting script](scripts/audit_sample.py).
 
 <!-- UPDATED:START -->
-Last updated: 2026-10-30. Latest filing included: Amazon 10-Q, accession 0001018724-26-000040, filed 2026-10-30.
+Last updated: 2026-12-15. Latest filing included: Oracle 10-Q, accession 0001193125-26-497485, filed 2026-12-15.
 <!-- UPDATED:END -->
 
 **Evidence freshness by issuer**
@@ -54,8 +54,8 @@ Last updated: 2026-10-30. Latest filing included: Amazon 10-Q, accession 0001018
 | Alphabet | 2026-10-29 10-Q (`0001652044-26-000084`) | [2026-10-29 10-Q](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm) |
 | Amazon | 2026-10-30 10-Q (`0001018724-26-000040`) | [2026-10-30 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) |
 | Meta | 2026-10-22 10-Q (`0001628280-26-066773`) | [2026-10-22 10-Q](https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm) |
-| Oracle | 2026-09-11 10-Q (`0001193125-26-389274`) | [2026-09-11 10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm) |
-| Nvidia | 2026-08-26 10-Q (`0001045810-26-000075`) | Outside guidance coverage |
+| Oracle | 2026-12-15 10-Q (`0001193125-26-497485`) | [2026-12-15 10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) |
+| Nvidia | 2026-12-09 10-Q (`0001045810-26-000101`) | Outside guidance coverage |
 <!-- FRESHNESS:END -->
 
 <!-- TABLE:START -->

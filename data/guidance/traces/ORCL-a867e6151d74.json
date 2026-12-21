@@ -1,0 +1,42 @@
+{
+  "id": "ORCL-a867e6151d74",
+  "passage": "\"Safe Harbor\" Statement: Statements in this press release relating to future plans, expectations, beliefs, intentions and prospects, including statements regarding the timing and amount of our capital expenditures and related net cash outlays, the expected effect of accelerated spending on full-year capital expenditures, the sufficiency of our funding for the fiscal year 2027 through fiscal year 2030 investment cycle, the expected timing and extent of cash outlay deferrals and capital expenditure offsets, future customer demand, the timing of our return to positive free cash flow and our future free cash flow targets, expected future revenues, cloud revenue growth, earnings per share, and future dividend payments are \"forward-looking statements\" and are subject to material risks and uncertainties.",
+  "rules": [
+    {
+      "cassette": null,
+      "checks": {},
+      "statement": {
+        "company": "ORCL",
+        "comparison_series": "capex",
+        "definition_note": "Capital expenditures",
+        "evidence_quote": "\"Safe Harbor\" Statement: Statements in this press release relating to future plans, expectations, beliefs, intentions and prospects, including statements regarding the timing and amount of our capital expenditures and related net cash outlays, the expected effect of accelerated spending on full-year capital expenditures, the sufficiency of our funding for the fiscal year 2027 through fiscal year 2030 investment cycle, the expected timing and extent of cash outlay deferrals and capital expenditure offsets, future customer demand, the timing of our return to positive free cash flow and our future free cash flow targets, expected future revenues, cloud revenue growth, earnings per share, and future dividend payments are \"forward-looking statements\" and are subject to material risks and uncertainties.",
+        "form": "8-K",
+        "mapping_reason": "The investing cash-flow statement uses this label.",
+        "proposal": {
+          "confidence": 1.0,
+          "direction": null,
+          "fiscal_year": null,
+          "guidance_kind": "none",
+          "high_usd": null,
+          "low_usd": null,
+          "rationale": "No target."
+        },
+        "source_accession": "0001193125-26-495937",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+        "statement_date": "2026-12-14",
+        "target_period": null
+      }
+    }
+  ],
+  "source": {
+    "accession": "0001193125-26-495937",
+    "company": "ORCL",
+    "filed": "2026-12-14",
+    "form": "8-K",
+    "raw_sha256": "bea24ea6cbbe8cb1aa294a761b523deb779a1c1897c0b8c2b374f3cd9881b722",
+    "results_period": null,
+    "sha256": "aaff29d7ffbd1634d58fd98eac444b4146234687f76b1973f6bcdc643101c6ba",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+    "windows": 5
+  }
+}

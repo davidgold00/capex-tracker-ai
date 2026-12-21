@@ -2878,6 +2878,27 @@
     },
     {
       "company": "ORCL",
+      "definition": "capex",
+      "direction": "up",
+      "evidence": [
+        {
+          "accession": "0001193125-26-497485",
+          "filed": "2026-12-15",
+          "form": "10-Q",
+          "id": "ORCL-7b9fc27162a3",
+          "quote": "We expect our capital expenditures in fiscal 2027 to be higher than fiscal 2026 as we increase our existing data center capacity and establish data centers in new geographic locations in order to meet current and expected customer demand for our cloud offerings.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        }
+      ],
+      "high": null,
+      "id": "ORCL-7b9fc27162a3",
+      "kind": "directional",
+      "low": null,
+      "statement_date": "2026-12-15",
+      "year": 2027
+    },
+    {
+      "company": "ORCL",
       "definition": "unresolved",
       "direction": "flat",
       "evidence": [
