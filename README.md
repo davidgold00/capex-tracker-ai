@@ -14,7 +14,7 @@ Tracks five technology companies' capital spending against operating cash flow a
 **In the four quarters to Q3 2026, Microsoft, Alphabet, Amazon, Meta and Oracle spent $691.0B on capex, equal to 95% of their operating cash flow, up from 64% a year earlier.** Q4 2026 is partial (1 of 5 companies have reported) and is excluded.
 <!-- HEADLINE:END -->
 
-The default headline covers five issuers over four quarters (n=20 company-quarters per trailing window). Reported capex includes spending outside AI.
+The default headline covers five issuers over four quarters (n=20 company-quarters per trailing window). The latest-complete-quarter table below covers just one quarter, so its intensity can differ. Both ratios divide aggregate reported capex by aggregate operating cash flow (OCF), not the average of the five issuer ratios. Reported capex includes spending outside AI.
 
 ## Guidance versus actual spending
 
@@ -103,11 +103,11 @@ On the [frozen filing test](eval/test_results.json), the rules found all **13 of
 
 ## Why this matters
 
-Microsoft, Alphabet, Amazon, Meta and Oracle are building data centers for AI workloads, and investors and analysts follow their capital spending closely. Capital expenditure is paid from the cash these companies generate, so its size relative to operating cash flow shows how much of that cash is being committed to infrastructure. Nvidia sells much of the hardware used in these data centers, which makes its revenue a useful view of the other side of the same spending. Companies do not break out AI spending separately, so reported capex is the closest public measure available.
+Microsoft, Alphabet, Amazon, Meta and Oracle are building data centers for AI workloads, and investors and analysts follow their capital spending closely. Capex intensity compares reported cash capital spending with operating cash generation. Above 100% means that capex exceeded OCF over that period; it does not identify whether borrowing, existing cash or another source funded the difference. The table's FCF is the computed OCF minus reported capex, not each issuer's own adjusted free cash flow definition. Nvidia's revenue provides a separate view of infrastructure demand, but it is not a direct reconciliation to these five buyers' capex. Companies do not break out AI spending separately, so reported capex is the closest public measure available.
 
 ## Methodology
 
-All figures come from the XBRL data companies file with the SEC. No figure is estimated or hand-entered.
+Historical actuals use SEC XBRL filings; quarter differences, calendar mappings, ratios and free cash flow are computed from those records. Guidance amounts come from dated narrative disclosures and enter the comparison only under the evidence-approval policy below. The historical figures and guidance ranges are not model-generated forecasts.
 
 **Filed guidance.** A rules baseline and a local Ollama model propose forecasts from earnings exhibits and MD&A. Code checks the quote, dollars, fiscal year and spending definition. Each forecast needs review before comparison with four matched XBRL quarters. The weekly update runs rules on new filings. A verified release and periodic filing can corroborate a claim. Verified dual-extractor agreement and manual review remain separate approval paths. Each approved row names its basis. The quarterly summary uses checked sentences from a fixed plan. [Review evidence and evaluation denominators](GUIDANCE_PROGRESS.md).
 
